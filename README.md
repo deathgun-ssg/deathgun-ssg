@@ -146,13 +146,17 @@ MOTTO     = find. break. erase.
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=deathgun-ssg&hide_border=true&background=0d0d0d&ring=ff2a2a&fire=ff2a2a&currStreakNum=ffffff&currStreakLabel=ff2a2a&sideNums=ffffff&sideLabels=c9d1d9&dates=8b949e" alt="Streak stats">
 </p>
 
+
+![Trophies](https://github-profile-trophy.vercel.app/?username=deathgun-ssg&theme=alduin&no-frame=true&no-bg=true&column=7&margin-w=10)
+
+<!-- 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=deathgun-ssg&theme=alduin&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies">
-</p>
-
-<p align="center">
+</p> -->
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=deathgun-ssg&hide_border=true&bg_color=0d0d0d&color=ff2a2a&line=b30000&point=ffffff&area=true&area_color=b30000)
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=deathgun-ssg&hide_border=true&bg_color=0d0d0d&color=ff2a2a&line=b30000&point=ffffff&area=true&area_color=b30000" alt="Activity graph" width="100%">
-</p>
+</p> -->
 
 ---
 
