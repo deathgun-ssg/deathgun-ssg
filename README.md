@@ -154,12 +154,12 @@ MOTTO     = find. break. erase.
 ![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=deathgun-ssg&hide_border=true&bg_color=0d0d0d&color=ff2a2a&line=b30000&point=ffffff&area=true&area_color=b30000) -->
 
 
-![Trophies]
+<!-- ![Trophies] -->
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=deathgun-ssg&theme=alduin&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies">
 </p>
 
-![Activity graph]
+<!-- ![Activity graph] -->
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=deathgun-ssg&hide_border=true&bg_color=0d0d0d&color=ff2a2a&line=b30000&point=ffffff&area=true&area_color=b30000" alt="Activity graph" width="100%">
 </p>
