@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sujal-singh-gaharwar-771992286"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff2a2a&labelColor=0d0d0d&color=b30000" alt="LinkedIn"></a>
-  <a href="mailto:sgaharwar143@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_Me-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff2a2a&labelColor=0d0d0d&color=b30000" alt="Email"></a>
+  <a href="mailto:roronoa.ssg@gmail.com"><img src="https://img.shields.io/badge/Email-Hire_Me-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff2a2a&labelColor=0d0d0d&color=b30000" alt="Email"></a>
   <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-b30000?style=for-the-badge&labelColor=0d0d0d" alt="Open to work">
   <img src="https://komarev.com/ghpvc/?username=deathgun-ssg&label=TARGETS+VISITED&color=b30000&labelColor=0d0d0d&style=for-the-badge" alt="Profile views">
 </p>
@@ -170,5 +170,5 @@ MOTTO     = find. break. erase.
 </p>
 
 <p align="center">
-  📫 <a href="mailto:sgaharwar143@gmail.com">sgaharwar143@gmail.com</a>
+  📫 <a href="mailto:roronoa.ssg@gmail.com">roronoa.ssg@gmail.com</a>
 </p>
